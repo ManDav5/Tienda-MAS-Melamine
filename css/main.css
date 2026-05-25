@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Hind+Guntur:wght@300;400;500;600;700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Oswald:wght@200..700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: whitesmoke;
+  font-family: "Hind Guntur", sans-serif;
+}
+
+nav {
+  background-color: rgb(163, 153, 129);
+  opacity: 0.92;
+}
+
+footer {
+  background-color: black;
+  block-size: 12rem;
+}
+footer p {
+  color: rgb(146, 146, 146);
+  font-size: 14px;
+}
+
+.MD-navbar-button {
+  color: white;
+  transition: 0.3s;
+}
+
+h1 {
+  color: rgb(71, 69, 66);
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+}
+
+h2{
+  margin-left: 96px;
+}
+
+.MD-main-hero {
+  background-color: whitesmoke;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: last baseline;
+  padding-left: 2rem;
+  padding-bottom: 1rem;
+  block-size: 10rem;
+}
+
+.MD-titulo-home {
+  font-size: 1.5rem;
+  background-size: cover;
+  background-position: center;
+}
+
+.MD-btn-primary {
+  background-color: rgb(89, 203, 87);
+  border: 1px solid rgb(89, 203, 87);
+}
+
+.MD-btn-primary:hover {
+  background-color: rgb(163, 153, 129);
+  border-color: rgb(163, 153, 129);
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-left: 96px;
+    margin-right: 96px;
+}

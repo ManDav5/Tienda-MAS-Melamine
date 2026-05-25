@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "nombre": "Mesa de Centro Nórdica",
+    "categoria": "Comedor",
+    "precio": 240,
+    "img": "assets/1mesaDeCentroNordica.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Panel TV Flotante",
+    "categoria": "Sala",
+    "precio": 350,
+    "img": "assets/2panelTvFlotante.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Librero Modular",
+    "categoria": "Sala",
+    "precio": 1450,
+    "img": "assets/3librero_Modular.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Consola TV Nordica",
+    "categoria": "Oficina",
+    "precio": 420,
+    "img": "assets/4consola_Tv_Nordica.png"
+  },
+  {
+    "id": 5,
+    "nombre": "Escritorio Lineal",
+    "categoria": "Iluminación",
+    "precio": 190,
+    "img": "assets/5escritorio_Lineal.png"
+  },
+  {
+    "id": 6,
+    "nombre": "Escritorio L",
+    "categoria": "Organizadores",
+    "precio": 310,
+    "img": "assets/6escritorioL.png"
+  },
+  {
+    "id": 7,
+    "nombre": "Archivador Móvil",
+    "categoria": "Decoración",
+    "precio": 280,
+    "img": "assets/7archivadorMovil.png"
+  },
+  {
+    "id": 8,
+    "nombre": "Repisas Flotantes",
+    "categoria": "Repisas",
+    "precio": 180,
+    "img": "assets/8repisasFlotantes.png"
+  },
+  {
+    "id": 9,
+    "nombre": "Velador Moderno",
+    "categoria": "Dormitorio",
+    "precio": 220,
+    "img": "assets/9veladorModerno.png"
+  },
+  {
+    "id": 10,
+    "nombre": "Ropero Moderno",
+    "categoria": "Dormitorio",
+    "precio": 850,
+    "img": "assets/10roperoModerno.png"
+  },
+  {
+    "id": 11,
+    "nombre": "Cómoda Moderna",
+    "categoria": "Dormitorio",
+    "precio": 450,
+    "img": "assets/11comodaModerna.png"
+  },
+  {
+    "id": 12,
+    "nombre": "Cabecera de Cama LED",
+    "categoria": "Dormitorio",
+    "precio": 380,
+    "img": "assets/12cabeceradeCamaLed.png"
+  },
+  {
+    "id": 13,
+    "nombre": "Mueble Microondas",
+    "categoria": "Cocina",
+    "precio": 520,
+    "img": "assets/13muebleMicroondas.png"
+  },
+  {
+    "id": 14,
+    "nombre": "Mesa de Comedor",
+    "categoria": "Comedor",
+    "precio": 950,
+    "img": "assets/14mesa_de_comedor.png"
+  },
+  {
+    "id": 15,
+    "nombre": "Carrito Bar",
+    "categoria": "Bar",
+    "precio": 620,
+    "img": "assets/15carrito_bar.png"
+  },
+  {
+    "id": 16,
+    "nombre": "Centro de Entretenimiento",
+    "categoria": "Sala",
+    "precio": 1200,
+    "img": "assets/16centro_de_entretenimiento.png"
+  },
+  {
+    "id": 17,
+    "nombre": "Biombo Divisor",
+    "categoria": "Decoración",
+    "precio": 340,
+    "img": "assets/17biombo_divisor.png"
+  },
+  {
+    "id": 18,
+    "nombre": "Estantería Móvil",
+    "categoria": "Organizadores",
+    "precio": 480,
+    "img": "assets/18estanteria_movil.png"
+  }
+]
